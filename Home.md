@@ -201,6 +201,7 @@ The average accuracy of the cross-validation was 66 percent, which did not impro
 
 ### Ensemble Learning - Bagging
 Because only classifier models can be used in the voting classification, bagging was performed with only KNN algorithm. As a result of bagging KNN, it was confirmed that the accuracy increased to 73%. it shows that bagging result accuracy is higher than 0.68 that is accuracy before bagging.
+
 ![image](https://user-images.githubusercontent.com/57340671/114292110-31d2cc80-9ac7-11eb-873c-7e5b44b22151.png)
 ![image](https://user-images.githubusercontent.com/57340671/114292111-339c9000-9ac7-11eb-9e2e-15519829cc5e.png)
 
